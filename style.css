@@ -1,0 +1,63 @@
+/*All common CSS starts here*/
+*{
+  margin: 0;
+  padding: 0;
+}
+ol,ul{
+  list-style: none;
+}
+a{
+  text-decoration: none;
+}
+/*All common CSS ends here*/
+
+/*Header Part Starts here*/
+#headerPart{
+  background-color: #222831;
+  padding: 48px 0;
+  border-bottom: 1px solid #EEEEEE;
+}
+
+#container{
+  width: 1320px;
+  margin: 0 auto;
+}
+
+#menus ul{
+  display: flex;
+  gap: 48px;
+
+}
+
+#headContainer{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  
+}
+
+#menus ul li a{
+  font-family:"Poppins", sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  color: #EEEEEE;
+}
+/*Header Part Ends here*/
+
+
+#bannerPart{
+    background-color: #222831;
+    padding-top: 163px;
+    padding-bottom: 73px;
+}
+#bannerLeft h1{
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-size: 96px;
+    line-height: 96px;
+    color: #FFFFFF;
+    width: 586px;
+}
+#bannerLeft h1 span{
+    color: #00ADB5;
+}
